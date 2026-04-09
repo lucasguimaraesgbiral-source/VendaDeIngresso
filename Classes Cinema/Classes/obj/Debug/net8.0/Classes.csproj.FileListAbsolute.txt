@@ -1,0 +1,14 @@
+E:\Segundo Ano\DS C# Alexandre\Classes Cinemax\Classes\obj\Debug\net8.0\Classes.GeneratedMSBuildEditorConfig.editorconfig
+E:\Segundo Ano\DS C# Alexandre\Classes Cinemax\Classes\obj\Debug\net8.0\Classes.AssemblyInfoInputs.cache
+E:\Segundo Ano\DS C# Alexandre\Classes Cinemax\Classes\obj\Debug\net8.0\Classes.AssemblyInfo.cs
+E:\Segundo Ano\DS C# Alexandre\Classes Cinemax\Classes\obj\Debug\net8.0\Classes.csproj.CoreCompileInputs.cache
+E:\Segundo Ano\DS C# Alexandre\Classes Cinemax\Classes\bin\Debug\net8.0\Classes.exe
+E:\Segundo Ano\DS C# Alexandre\Classes Cinemax\Classes\bin\Debug\net8.0\Classes.deps.json
+E:\Segundo Ano\DS C# Alexandre\Classes Cinemax\Classes\bin\Debug\net8.0\Classes.runtimeconfig.json
+E:\Segundo Ano\DS C# Alexandre\Classes Cinemax\Classes\bin\Debug\net8.0\Classes.dll
+E:\Segundo Ano\DS C# Alexandre\Classes Cinemax\Classes\bin\Debug\net8.0\Classes.pdb
+E:\Segundo Ano\DS C# Alexandre\Classes Cinemax\Classes\obj\Debug\net8.0\Classes.dll
+E:\Segundo Ano\DS C# Alexandre\Classes Cinemax\Classes\obj\Debug\net8.0\refint\Classes.dll
+E:\Segundo Ano\DS C# Alexandre\Classes Cinemax\Classes\obj\Debug\net8.0\Classes.pdb
+E:\Segundo Ano\DS C# Alexandre\Classes Cinemax\Classes\obj\Debug\net8.0\Classes.genruntimeconfig.cache
+E:\Segundo Ano\DS C# Alexandre\Classes Cinemax\Classes\obj\Debug\net8.0\ref\Classes.dll
